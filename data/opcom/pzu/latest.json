@@ -973,6 +973,6 @@
   "deliveryDay": "2026-12-07",
   "sourceUrl": "https://www.opcom.ro/rapoarte-pzu-raportPIP-export-csv/7/12/2026/ro",
   "pageUrl": "https://www.opcom.ro/grafice-ip-raportPIP-si-volumTranzactionat/ro",
-  "updatedAtUtc": "2026-12-07T05:58:12.782Z",
+  "updatedAtUtc": "2026-12-07T18:51:14.121Z",
   "generatedBy": "GitHub Actions / scripts/fetch-opcom-pzu-cache.mjs"
 }
