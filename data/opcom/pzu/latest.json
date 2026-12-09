@@ -5,18 +5,18 @@
   "currency": "Lei/MWh",
   "granularity": "15m",
   "intervals": 96,
-  "min": 1133,
-  "max": 2834,
-  "avg": 1862,
+  "min": 467,
+  "max": 2524,
+  "avg": 1715,
   "records": [
     {
       "interval": 1,
       "i": 0,
       "hour": 0,
       "label": "00:00",
-      "price": 1477,
-      "priceLeiMwh": 1477,
-      "rawPriceLeiMwh": 1476.5,
+      "price": 1377,
+      "priceLeiMwh": 1377,
+      "rawPriceLeiMwh": 1376.5,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -24,9 +24,9 @@
       "i": 1,
       "hour": 0.25,
       "label": "00:15",
-      "price": 1541,
-      "priceLeiMwh": 1541,
-      "rawPriceLeiMwh": 1541.36,
+      "price": 1384,
+      "priceLeiMwh": 1384,
+      "rawPriceLeiMwh": 1384.22,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -34,9 +34,9 @@
       "i": 2,
       "hour": 0.5,
       "label": "00:30",
-      "price": 1800,
-      "priceLeiMwh": 1800,
-      "rawPriceLeiMwh": 1799.96,
+      "price": 1190,
+      "priceLeiMwh": 1190,
+      "rawPriceLeiMwh": 1190.06,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -44,9 +44,9 @@
       "i": 3,
       "hour": 0.75,
       "label": "00:45",
-      "price": 1731,
-      "priceLeiMwh": 1731,
-      "rawPriceLeiMwh": 1730.64,
+      "price": 1185,
+      "priceLeiMwh": 1185,
+      "rawPriceLeiMwh": 1184.89,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -54,9 +54,9 @@
       "i": 4,
       "hour": 1,
       "label": "01:00",
-      "price": 1624,
-      "priceLeiMwh": 1624,
-      "rawPriceLeiMwh": 1624.17,
+      "price": 1191,
+      "priceLeiMwh": 1191,
+      "rawPriceLeiMwh": 1190.93,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -64,9 +64,9 @@
       "i": 5,
       "hour": 1.25,
       "label": "01:15",
-      "price": 1766,
-      "priceLeiMwh": 1766,
-      "rawPriceLeiMwh": 1766.45,
+      "price": 1184,
+      "priceLeiMwh": 1184,
+      "rawPriceLeiMwh": 1183.94,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -74,9 +74,9 @@
       "i": 6,
       "hour": 1.5,
       "label": "01:30",
-      "price": 1705,
-      "priceLeiMwh": 1705,
-      "rawPriceLeiMwh": 1705.38,
+      "price": 1258,
+      "priceLeiMwh": 1258,
+      "rawPriceLeiMwh": 1257.55,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -84,9 +84,9 @@
       "i": 7,
       "hour": 1.75,
       "label": "01:45",
-      "price": 1672,
-      "priceLeiMwh": 1672,
-      "rawPriceLeiMwh": 1671.75,
+      "price": 1301,
+      "priceLeiMwh": 1301,
+      "rawPriceLeiMwh": 1300.73,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -94,9 +94,9 @@
       "i": 8,
       "hour": 2,
       "label": "02:00",
-      "price": 1730,
-      "priceLeiMwh": 1730,
-      "rawPriceLeiMwh": 1730.31,
+      "price": 1206,
+      "priceLeiMwh": 1206,
+      "rawPriceLeiMwh": 1206.02,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -104,9 +104,9 @@
       "i": 9,
       "hour": 2.25,
       "label": "02:15",
-      "price": 1617,
-      "priceLeiMwh": 1617,
-      "rawPriceLeiMwh": 1616.6,
+      "price": 1193,
+      "priceLeiMwh": 1193,
+      "rawPriceLeiMwh": 1192.76,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -114,9 +114,9 @@
       "i": 10,
       "hour": 2.5,
       "label": "02:30",
-      "price": 1613,
-      "priceLeiMwh": 1613,
-      "rawPriceLeiMwh": 1613.34,
+      "price": 1245,
+      "priceLeiMwh": 1245,
+      "rawPriceLeiMwh": 1244.99,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -124,9 +124,9 @@
       "i": 11,
       "hour": 2.75,
       "label": "02:45",
-      "price": 1616,
-      "priceLeiMwh": 1616,
-      "rawPriceLeiMwh": 1615.51,
+      "price": 1273,
+      "priceLeiMwh": 1273,
+      "rawPriceLeiMwh": 1273.1,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -134,9 +134,9 @@
       "i": 12,
       "hour": 3,
       "label": "03:00",
-      "price": 1612,
-      "priceLeiMwh": 1612,
-      "rawPriceLeiMwh": 1611.71,
+      "price": 1189,
+      "priceLeiMwh": 1189,
+      "rawPriceLeiMwh": 1188.83,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -144,9 +144,9 @@
       "i": 13,
       "hour": 3.25,
       "label": "03:15",
-      "price": 1607,
-      "priceLeiMwh": 1607,
-      "rawPriceLeiMwh": 1607.43,
+      "price": 1222,
+      "priceLeiMwh": 1222,
+      "rawPriceLeiMwh": 1221.57,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -154,9 +154,9 @@
       "i": 14,
       "hour": 3.5,
       "label": "03:30",
-      "price": 1669,
-      "priceLeiMwh": 1669,
-      "rawPriceLeiMwh": 1669.04,
+      "price": 1297,
+      "priceLeiMwh": 1297,
+      "rawPriceLeiMwh": 1296.91,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -164,9 +164,9 @@
       "i": 15,
       "hour": 3.75,
       "label": "03:45",
-      "price": 1647,
-      "priceLeiMwh": 1647,
-      "rawPriceLeiMwh": 1646.58,
+      "price": 1302,
+      "priceLeiMwh": 1302,
+      "rawPriceLeiMwh": 1301.53,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -174,9 +174,9 @@
       "i": 16,
       "hour": 4,
       "label": "04:00",
-      "price": 1639,
-      "priceLeiMwh": 1639,
-      "rawPriceLeiMwh": 1638.83,
+      "price": 1213,
+      "priceLeiMwh": 1213,
+      "rawPriceLeiMwh": 1212.71,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -184,9 +184,9 @@
       "i": 17,
       "hour": 4.25,
       "label": "04:15",
-      "price": 1628,
-      "priceLeiMwh": 1628,
-      "rawPriceLeiMwh": 1627.62,
+      "price": 1246,
+      "priceLeiMwh": 1246,
+      "rawPriceLeiMwh": 1245.53,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -194,9 +194,9 @@
       "i": 18,
       "hour": 4.5,
       "label": "04:30",
-      "price": 1624,
-      "priceLeiMwh": 1624,
-      "rawPriceLeiMwh": 1623.63,
+      "price": 1337,
+      "priceLeiMwh": 1337,
+      "rawPriceLeiMwh": 1336.96,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -204,9 +204,9 @@
       "i": 19,
       "hour": 4.75,
       "label": "04:45",
-      "price": 1628,
-      "priceLeiMwh": 1628,
-      "rawPriceLeiMwh": 1627.54,
+      "price": 1500,
+      "priceLeiMwh": 1500,
+      "rawPriceLeiMwh": 1500.03,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -214,9 +214,9 @@
       "i": 20,
       "hour": 5,
       "label": "05:00",
-      "price": 1643,
-      "priceLeiMwh": 1643,
-      "rawPriceLeiMwh": 1643.41,
+      "price": 1382,
+      "priceLeiMwh": 1382,
+      "rawPriceLeiMwh": 1382.04,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -224,9 +224,9 @@
       "i": 21,
       "hour": 5.25,
       "label": "05:15",
-      "price": 1662,
-      "priceLeiMwh": 1662,
-      "rawPriceLeiMwh": 1662.42,
+      "price": 1409,
+      "priceLeiMwh": 1409,
+      "rawPriceLeiMwh": 1409,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -234,9 +234,9 @@
       "i": 22,
       "hour": 5.5,
       "label": "05:30",
-      "price": 1666,
-      "priceLeiMwh": 1666,
-      "rawPriceLeiMwh": 1665.75,
+      "price": 1519,
+      "priceLeiMwh": 1519,
+      "rawPriceLeiMwh": 1518.77,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -244,9 +244,9 @@
       "i": 23,
       "hour": 5.75,
       "label": "05:45",
-      "price": 1831,
-      "priceLeiMwh": 1831,
-      "rawPriceLeiMwh": 1830.78,
+      "price": 1661,
+      "priceLeiMwh": 1661,
+      "rawPriceLeiMwh": 1661.24,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -254,9 +254,9 @@
       "i": 24,
       "hour": 6,
       "label": "06:00",
-      "price": 1932,
-      "priceLeiMwh": 1932,
-      "rawPriceLeiMwh": 1932.14,
+      "price": 1689,
+      "priceLeiMwh": 1689,
+      "rawPriceLeiMwh": 1689.02,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -264,9 +264,9 @@
       "i": 25,
       "hour": 6.25,
       "label": "06:15",
-      "price": 2167,
-      "priceLeiMwh": 2167,
-      "rawPriceLeiMwh": 2166.63,
+      "price": 1804,
+      "priceLeiMwh": 1804,
+      "rawPriceLeiMwh": 1804.06,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -274,9 +274,9 @@
       "i": 26,
       "hour": 6.5,
       "label": "06:30",
-      "price": 2308,
-      "priceLeiMwh": 2308,
-      "rawPriceLeiMwh": 2308.27,
+      "price": 1917,
+      "priceLeiMwh": 1917,
+      "rawPriceLeiMwh": 1917.44,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -284,9 +284,9 @@
       "i": 27,
       "hour": 6.75,
       "label": "06:45",
-      "price": 2453,
-      "priceLeiMwh": 2453,
-      "rawPriceLeiMwh": 2453.34,
+      "price": 2071,
+      "priceLeiMwh": 2071,
+      "rawPriceLeiMwh": 2071.22,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -294,9 +294,9 @@
       "i": 28,
       "hour": 7,
       "label": "07:00",
-      "price": 2830,
-      "priceLeiMwh": 2830,
-      "rawPriceLeiMwh": 2830.14,
+      "price": 1905,
+      "priceLeiMwh": 1905,
+      "rawPriceLeiMwh": 1905.03,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -304,9 +304,9 @@
       "i": 29,
       "hour": 7.25,
       "label": "07:15",
-      "price": 2802,
-      "priceLeiMwh": 2802,
-      "rawPriceLeiMwh": 2801.94,
+      "price": 1864,
+      "priceLeiMwh": 1864,
+      "rawPriceLeiMwh": 1864.44,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -314,9 +314,9 @@
       "i": 30,
       "hour": 7.5,
       "label": "07:30",
-      "price": 2834,
-      "priceLeiMwh": 2834,
-      "rawPriceLeiMwh": 2834.46,
+      "price": 1690,
+      "priceLeiMwh": 1690,
+      "rawPriceLeiMwh": 1690.34,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -324,9 +324,9 @@
       "i": 31,
       "hour": 7.75,
       "label": "07:45",
-      "price": 2419,
-      "priceLeiMwh": 2419,
-      "rawPriceLeiMwh": 2418.9,
+      "price": 1942,
+      "priceLeiMwh": 1942,
+      "rawPriceLeiMwh": 1941.85,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -334,9 +334,9 @@
       "i": 32,
       "hour": 8,
       "label": "08:00",
-      "price": 2149,
-      "priceLeiMwh": 2149,
-      "rawPriceLeiMwh": 2149.38,
+      "price": 1861,
+      "priceLeiMwh": 1861,
+      "rawPriceLeiMwh": 1860.85,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -344,9 +344,9 @@
       "i": 33,
       "hour": 8.25,
       "label": "08:15",
-      "price": 1999,
-      "priceLeiMwh": 1999,
-      "rawPriceLeiMwh": 1998.95,
+      "price": 1839,
+      "priceLeiMwh": 1839,
+      "rawPriceLeiMwh": 1838.84,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -354,9 +354,9 @@
       "i": 34,
       "hour": 8.5,
       "label": "08:30",
-      "price": 1888,
-      "priceLeiMwh": 1888,
-      "rawPriceLeiMwh": 1887.56,
+      "price": 1685,
+      "priceLeiMwh": 1685,
+      "rawPriceLeiMwh": 1685.26,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -364,9 +364,9 @@
       "i": 35,
       "hour": 8.75,
       "label": "08:45",
-      "price": 1858,
-      "priceLeiMwh": 1858,
-      "rawPriceLeiMwh": 1857.64,
+      "price": 1687,
+      "priceLeiMwh": 1687,
+      "rawPriceLeiMwh": 1687.42,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -374,9 +374,9 @@
       "i": 36,
       "hour": 9,
       "label": "09:00",
-      "price": 1681,
-      "priceLeiMwh": 1681,
-      "rawPriceLeiMwh": 1681,
+      "price": 1867,
+      "priceLeiMwh": 1867,
+      "rawPriceLeiMwh": 1867.09,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -384,9 +384,9 @@
       "i": 37,
       "hour": 9.25,
       "label": "09:15",
-      "price": 1700,
-      "priceLeiMwh": 1700,
-      "rawPriceLeiMwh": 1700.3,
+      "price": 1749,
+      "priceLeiMwh": 1749,
+      "rawPriceLeiMwh": 1749.29,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -394,9 +394,9 @@
       "i": 38,
       "hour": 9.5,
       "label": "09:30",
-      "price": 1651,
-      "priceLeiMwh": 1651,
-      "rawPriceLeiMwh": 1651.41,
+      "price": 1604,
+      "priceLeiMwh": 1604,
+      "rawPriceLeiMwh": 1604.32,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -404,9 +404,9 @@
       "i": 39,
       "hour": 9.75,
       "label": "09:45",
-      "price": 1610,
-      "priceLeiMwh": 1610,
-      "rawPriceLeiMwh": 1609.95,
+      "price": 1110,
+      "priceLeiMwh": 1110,
+      "rawPriceLeiMwh": 1109.5,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -414,9 +414,9 @@
       "i": 40,
       "hour": 10,
       "label": "10:00",
-      "price": 1683,
-      "priceLeiMwh": 1683,
-      "rawPriceLeiMwh": 1683.08,
+      "price": 1500,
+      "priceLeiMwh": 1500,
+      "rawPriceLeiMwh": 1500.04,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -424,9 +424,9 @@
       "i": 41,
       "hour": 10.25,
       "label": "10:15",
-      "price": 1683,
-      "priceLeiMwh": 1683,
-      "rawPriceLeiMwh": 1682.76,
+      "price": 1102,
+      "priceLeiMwh": 1102,
+      "rawPriceLeiMwh": 1102.12,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -434,9 +434,9 @@
       "i": 42,
       "hour": 10.5,
       "label": "10:30",
-      "price": 1642,
-      "priceLeiMwh": 1642,
-      "rawPriceLeiMwh": 1642.35,
+      "price": 1012,
+      "priceLeiMwh": 1012,
+      "rawPriceLeiMwh": 1012.26,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -444,9 +444,9 @@
       "i": 43,
       "hour": 10.75,
       "label": "10:45",
-      "price": 1636,
-      "priceLeiMwh": 1636,
-      "rawPriceLeiMwh": 1635.53,
+      "price": 1393,
+      "priceLeiMwh": 1393,
+      "rawPriceLeiMwh": 1393.38,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -454,9 +454,9 @@
       "i": 44,
       "hour": 11,
       "label": "11:00",
-      "price": 1654,
-      "priceLeiMwh": 1654,
-      "rawPriceLeiMwh": 1653.99,
+      "price": 467,
+      "priceLeiMwh": 467,
+      "rawPriceLeiMwh": 467.02,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -464,9 +464,9 @@
       "i": 45,
       "hour": 11.25,
       "label": "11:15",
-      "price": 1622,
-      "priceLeiMwh": 1622,
-      "rawPriceLeiMwh": 1622.04,
+      "price": 999,
+      "priceLeiMwh": 999,
+      "rawPriceLeiMwh": 999.02,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -474,9 +474,9 @@
       "i": 46,
       "hour": 11.5,
       "label": "11:30",
-      "price": 1605,
-      "priceLeiMwh": 1605,
-      "rawPriceLeiMwh": 1604.67,
+      "price": 1052,
+      "priceLeiMwh": 1052,
+      "rawPriceLeiMwh": 1052.07,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -484,9 +484,9 @@
       "i": 47,
       "hour": 11.75,
       "label": "11:45",
-      "price": 1605,
-      "priceLeiMwh": 1605,
-      "rawPriceLeiMwh": 1604.67,
+      "price": 1052,
+      "priceLeiMwh": 1052,
+      "rawPriceLeiMwh": 1052.08,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -494,9 +494,9 @@
       "i": 48,
       "hour": 12,
       "label": "12:00",
-      "price": 1622,
-      "priceLeiMwh": 1622,
-      "rawPriceLeiMwh": 1622.17,
+      "price": 1052,
+      "priceLeiMwh": 1052,
+      "rawPriceLeiMwh": 1052.06,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -504,9 +504,9 @@
       "i": 49,
       "hour": 12.25,
       "label": "12:15",
-      "price": 1588,
-      "priceLeiMwh": 1588,
-      "rawPriceLeiMwh": 1587.8,
+      "price": 1143,
+      "priceLeiMwh": 1143,
+      "rawPriceLeiMwh": 1143.23,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -514,9 +514,9 @@
       "i": 50,
       "hour": 12.5,
       "label": "12:30",
-      "price": 1604,
-      "priceLeiMwh": 1604,
-      "rawPriceLeiMwh": 1604.14,
+      "price": 1219,
+      "priceLeiMwh": 1219,
+      "rawPriceLeiMwh": 1218.58,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -524,9 +524,9 @@
       "i": 51,
       "hour": 12.75,
       "label": "12:45",
-      "price": 1588,
-      "priceLeiMwh": 1588,
-      "rawPriceLeiMwh": 1588.03,
+      "price": 919,
+      "priceLeiMwh": 919,
+      "rawPriceLeiMwh": 919.38,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -534,9 +534,9 @@
       "i": 52,
       "hour": 13,
       "label": "13:00",
-      "price": 1605,
-      "priceLeiMwh": 1605,
-      "rawPriceLeiMwh": 1604.67,
+      "price": 1511,
+      "priceLeiMwh": 1511,
+      "rawPriceLeiMwh": 1510.78,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -544,9 +544,9 @@
       "i": 53,
       "hour": 13.25,
       "label": "13:15",
-      "price": 1599,
-      "priceLeiMwh": 1599,
-      "rawPriceLeiMwh": 1598.77,
+      "price": 1386,
+      "priceLeiMwh": 1386,
+      "rawPriceLeiMwh": 1385.82,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -554,9 +554,9 @@
       "i": 54,
       "hour": 13.5,
       "label": "13:30",
-      "price": 1604,
-      "priceLeiMwh": 1604,
-      "rawPriceLeiMwh": 1604.3,
+      "price": 1843,
+      "priceLeiMwh": 1843,
+      "rawPriceLeiMwh": 1843.13,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -564,9 +564,9 @@
       "i": 55,
       "hour": 13.75,
       "label": "13:45",
-      "price": 1599,
-      "priceLeiMwh": 1599,
-      "rawPriceLeiMwh": 1598.91,
+      "price": 2098,
+      "priceLeiMwh": 2098,
+      "rawPriceLeiMwh": 2098.03,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -574,9 +574,9 @@
       "i": 56,
       "hour": 14,
       "label": "14:00",
-      "price": 1551,
-      "priceLeiMwh": 1551,
-      "rawPriceLeiMwh": 1551.15,
+      "price": 1034,
+      "priceLeiMwh": 1034,
+      "rawPriceLeiMwh": 1034.46,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -584,9 +584,9 @@
       "i": 57,
       "hour": 14.25,
       "label": "14:15",
-      "price": 1603,
-      "priceLeiMwh": 1603,
-      "rawPriceLeiMwh": 1603.01,
+      "price": 2045,
+      "priceLeiMwh": 2045,
+      "rawPriceLeiMwh": 2045.28,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -594,9 +594,9 @@
       "i": 58,
       "hour": 14.5,
       "label": "14:30",
-      "price": 1795,
-      "priceLeiMwh": 1795,
-      "rawPriceLeiMwh": 1795.19,
+      "price": 2228,
+      "priceLeiMwh": 2228,
+      "rawPriceLeiMwh": 2227.57,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -604,9 +604,9 @@
       "i": 59,
       "hour": 14.75,
       "label": "14:45",
-      "price": 2150,
-      "priceLeiMwh": 2150,
-      "rawPriceLeiMwh": 2150.03,
+      "price": 2269,
+      "priceLeiMwh": 2269,
+      "rawPriceLeiMwh": 2268.86,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -614,9 +614,9 @@
       "i": 60,
       "hour": 15,
       "label": "15:00",
-      "price": 1626,
-      "priceLeiMwh": 1626,
-      "rawPriceLeiMwh": 1626.08,
+      "price": 2372,
+      "priceLeiMwh": 2372,
+      "rawPriceLeiMwh": 2372.08,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -624,9 +624,9 @@
       "i": 61,
       "hour": 15.25,
       "label": "15:15",
-      "price": 1917,
-      "priceLeiMwh": 1917,
-      "rawPriceLeiMwh": 1916.85,
+      "price": 2477,
+      "priceLeiMwh": 2477,
+      "rawPriceLeiMwh": 2477.34,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -634,9 +634,9 @@
       "i": 62,
       "hour": 15.5,
       "label": "15:30",
-      "price": 2009,
-      "priceLeiMwh": 2009,
-      "rawPriceLeiMwh": 2008.85,
+      "price": 2453,
+      "priceLeiMwh": 2453,
+      "rawPriceLeiMwh": 2453.44,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -644,9 +644,9 @@
       "i": 63,
       "hour": 15.75,
       "label": "15:45",
-      "price": 2218,
-      "priceLeiMwh": 2218,
-      "rawPriceLeiMwh": 2218.41,
+      "price": 2493,
+      "priceLeiMwh": 2493,
+      "rawPriceLeiMwh": 2492.86,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -654,9 +654,9 @@
       "i": 64,
       "hour": 16,
       "label": "16:00",
-      "price": 1717,
-      "priceLeiMwh": 1717,
-      "rawPriceLeiMwh": 1716.95,
+      "price": 2437,
+      "priceLeiMwh": 2437,
+      "rawPriceLeiMwh": 2437.01,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -664,9 +664,9 @@
       "i": 65,
       "hour": 16.25,
       "label": "16:15",
-      "price": 1794,
-      "priceLeiMwh": 1794,
-      "rawPriceLeiMwh": 1794.03,
+      "price": 2453,
+      "priceLeiMwh": 2453,
+      "rawPriceLeiMwh": 2453.29,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -674,9 +674,9 @@
       "i": 66,
       "hour": 16.5,
       "label": "16:30",
-      "price": 1900,
-      "priceLeiMwh": 1900,
-      "rawPriceLeiMwh": 1900.18,
+      "price": 2484,
+      "priceLeiMwh": 2484,
+      "rawPriceLeiMwh": 2483.89,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -684,9 +684,9 @@
       "i": 67,
       "hour": 16.75,
       "label": "16:45",
-      "price": 1988,
-      "priceLeiMwh": 1988,
-      "rawPriceLeiMwh": 1988.41,
+      "price": 2524,
+      "priceLeiMwh": 2524,
+      "rawPriceLeiMwh": 2524.16,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -694,9 +694,9 @@
       "i": 68,
       "hour": 17,
       "label": "17:00",
-      "price": 2372,
-      "priceLeiMwh": 2372,
-      "rawPriceLeiMwh": 2371.53,
+      "price": 2348,
+      "priceLeiMwh": 2348,
+      "rawPriceLeiMwh": 2348.27,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -704,9 +704,9 @@
       "i": 69,
       "hour": 17.25,
       "label": "17:15",
-      "price": 2796,
-      "priceLeiMwh": 2796,
-      "rawPriceLeiMwh": 2796.35,
+      "price": 2441,
+      "priceLeiMwh": 2441,
+      "rawPriceLeiMwh": 2440.95,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -714,9 +714,9 @@
       "i": 70,
       "hour": 17.5,
       "label": "17:30",
-      "price": 2761,
-      "priceLeiMwh": 2761,
-      "rawPriceLeiMwh": 2761.01,
+      "price": 2447,
+      "priceLeiMwh": 2447,
+      "rawPriceLeiMwh": 2446.99,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -724,9 +724,9 @@
       "i": 71,
       "hour": 17.75,
       "label": "17:45",
-      "price": 2619,
-      "priceLeiMwh": 2619,
-      "rawPriceLeiMwh": 2618.61,
+      "price": 2444,
+      "priceLeiMwh": 2444,
+      "rawPriceLeiMwh": 2443.67,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -734,9 +734,9 @@
       "i": 72,
       "hour": 18,
       "label": "18:00",
-      "price": 2710,
-      "priceLeiMwh": 2710,
-      "rawPriceLeiMwh": 2710.12,
+      "price": 2296,
+      "priceLeiMwh": 2296,
+      "rawPriceLeiMwh": 2296.03,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -744,9 +744,9 @@
       "i": 73,
       "hour": 18.25,
       "label": "18:15",
-      "price": 2672,
-      "priceLeiMwh": 2672,
-      "rawPriceLeiMwh": 2672.27,
+      "price": 2408,
+      "priceLeiMwh": 2408,
+      "rawPriceLeiMwh": 2408.16,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -754,9 +754,9 @@
       "i": 74,
       "hour": 18.5,
       "label": "18:30",
-      "price": 2630,
-      "priceLeiMwh": 2630,
-      "rawPriceLeiMwh": 2629.64,
+      "price": 2408,
+      "priceLeiMwh": 2408,
+      "rawPriceLeiMwh": 2408,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -764,9 +764,9 @@
       "i": 75,
       "hour": 18.75,
       "label": "18:45",
-      "price": 2581,
-      "priceLeiMwh": 2581,
-      "rawPriceLeiMwh": 2581.17,
+      "price": 2407,
+      "priceLeiMwh": 2407,
+      "rawPriceLeiMwh": 2407.24,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -774,9 +774,9 @@
       "i": 76,
       "hour": 19,
       "label": "19:00",
-      "price": 2566,
-      "priceLeiMwh": 2566,
-      "rawPriceLeiMwh": 2566.19,
+      "price": 2403,
+      "priceLeiMwh": 2403,
+      "rawPriceLeiMwh": 2402.6,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -784,9 +784,9 @@
       "i": 77,
       "hour": 19.25,
       "label": "19:15",
-      "price": 2552,
-      "priceLeiMwh": 2552,
-      "rawPriceLeiMwh": 2551.76,
+      "price": 2460,
+      "priceLeiMwh": 2460,
+      "rawPriceLeiMwh": 2459.7,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -794,9 +794,9 @@
       "i": 78,
       "hour": 19.5,
       "label": "19:30",
-      "price": 2527,
-      "priceLeiMwh": 2527,
-      "rawPriceLeiMwh": 2526.64,
+      "price": 2457,
+      "priceLeiMwh": 2457,
+      "rawPriceLeiMwh": 2457.3,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -804,9 +804,9 @@
       "i": 79,
       "hour": 19.75,
       "label": "19:45",
-      "price": 2416,
-      "priceLeiMwh": 2416,
-      "rawPriceLeiMwh": 2415.72,
+      "price": 2380,
+      "priceLeiMwh": 2380,
+      "rawPriceLeiMwh": 2380.12,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -814,9 +814,9 @@
       "i": 80,
       "hour": 20,
       "label": "20:00",
-      "price": 2572,
-      "priceLeiMwh": 2572,
-      "rawPriceLeiMwh": 2571.83,
+      "price": 2458,
+      "priceLeiMwh": 2458,
+      "rawPriceLeiMwh": 2457.51,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -824,9 +824,9 @@
       "i": 81,
       "hour": 20.25,
       "label": "20:15",
-      "price": 2439,
-      "priceLeiMwh": 2439,
-      "rawPriceLeiMwh": 2439.23,
+      "price": 2479,
+      "priceLeiMwh": 2479,
+      "rawPriceLeiMwh": 2479.06,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -834,9 +834,9 @@
       "i": 82,
       "hour": 20.5,
       "label": "20:30",
-      "price": 1639,
-      "priceLeiMwh": 1639,
-      "rawPriceLeiMwh": 1638.61,
+      "price": 2364,
+      "priceLeiMwh": 2364,
+      "rawPriceLeiMwh": 2363.64,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -844,9 +844,9 @@
       "i": 83,
       "hour": 20.75,
       "label": "20:45",
-      "price": 1627,
-      "priceLeiMwh": 1627,
-      "rawPriceLeiMwh": 1627.19,
+      "price": 2192,
+      "priceLeiMwh": 2192,
+      "rawPriceLeiMwh": 2192.35,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -854,9 +854,9 @@
       "i": 84,
       "hour": 21,
       "label": "21:00",
-      "price": 2077,
-      "priceLeiMwh": 2077,
-      "rawPriceLeiMwh": 2077.32,
+      "price": 2191,
+      "priceLeiMwh": 2191,
+      "rawPriceLeiMwh": 2190.6,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -864,9 +864,9 @@
       "i": 85,
       "hour": 21.25,
       "label": "21:15",
-      "price": 1927,
-      "priceLeiMwh": 1927,
-      "rawPriceLeiMwh": 1926.54,
+      "price": 2067,
+      "priceLeiMwh": 2067,
+      "rawPriceLeiMwh": 2066.9,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -874,9 +874,9 @@
       "i": 86,
       "hour": 21.5,
       "label": "21:30",
-      "price": 1533,
-      "priceLeiMwh": 1533,
-      "rawPriceLeiMwh": 1532.68,
+      "price": 1958,
+      "priceLeiMwh": 1958,
+      "rawPriceLeiMwh": 1957.7,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -884,9 +884,9 @@
       "i": 87,
       "hour": 21.75,
       "label": "21:45",
-      "price": 1341,
-      "priceLeiMwh": 1341,
-      "rawPriceLeiMwh": 1340.96,
+      "price": 1832,
+      "priceLeiMwh": 1832,
+      "rawPriceLeiMwh": 1831.73,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -894,9 +894,9 @@
       "i": 88,
       "hour": 22,
       "label": "22:00",
-      "price": 1409,
-      "priceLeiMwh": 1409,
-      "rawPriceLeiMwh": 1408.55,
+      "price": 1818,
+      "priceLeiMwh": 1818,
+      "rawPriceLeiMwh": 1817.73,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -904,9 +904,9 @@
       "i": 89,
       "hour": 22.25,
       "label": "22:15",
-      "price": 1365,
-      "priceLeiMwh": 1365,
-      "rawPriceLeiMwh": 1364.75,
+      "price": 1690,
+      "priceLeiMwh": 1690,
+      "rawPriceLeiMwh": 1690.09,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -914,9 +914,9 @@
       "i": 90,
       "hour": 22.5,
       "label": "22:30",
-      "price": 1295,
-      "priceLeiMwh": 1295,
-      "rawPriceLeiMwh": 1295.41,
+      "price": 1477,
+      "priceLeiMwh": 1477,
+      "rawPriceLeiMwh": 1476.7,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -924,9 +924,9 @@
       "i": 91,
       "hour": 22.75,
       "label": "22:45",
-      "price": 1262,
-      "priceLeiMwh": 1262,
-      "rawPriceLeiMwh": 1262.32,
+      "price": 1307,
+      "priceLeiMwh": 1307,
+      "rawPriceLeiMwh": 1307.11,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -934,9 +934,9 @@
       "i": 92,
       "hour": 23,
       "label": "23:00",
-      "price": 1303,
-      "priceLeiMwh": 1303,
-      "rawPriceLeiMwh": 1302.79,
+      "price": 1538,
+      "priceLeiMwh": 1538,
+      "rawPriceLeiMwh": 1537.83,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -944,9 +944,9 @@
       "i": 93,
       "hour": 23.25,
       "label": "23:15",
-      "price": 1210,
-      "priceLeiMwh": 1210,
-      "rawPriceLeiMwh": 1209.93,
+      "price": 1335,
+      "priceLeiMwh": 1335,
+      "rawPriceLeiMwh": 1334.56,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -954,9 +954,9 @@
       "i": 94,
       "hour": 23.5,
       "label": "23:30",
-      "price": 1182,
-      "priceLeiMwh": 1182,
-      "rawPriceLeiMwh": 1181.77,
+      "price": 1259,
+      "priceLeiMwh": 1259,
+      "rawPriceLeiMwh": 1258.54,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     },
     {
@@ -964,15 +964,15 @@
       "i": 95,
       "hour": 23.75,
       "label": "23:45",
-      "price": 1133,
-      "priceLeiMwh": 1133,
-      "rawPriceLeiMwh": 1132.66,
+      "price": 1258,
+      "priceLeiMwh": 1258,
+      "rawPriceLeiMwh": 1257.58,
       "source": "OPCOM PZU / ROPEX_DAM_15min"
     }
   ],
-  "deliveryDay": "2026-12-08",
-  "sourceUrl": "https://www.opcom.ro/rapoarte-pzu-raportPIP-export-csv/8/12/2026/ro",
+  "deliveryDay": "2026-12-09",
+  "sourceUrl": "https://www.opcom.ro/rapoarte-pzu-raportPIP-export-csv/9/12/2026/ro",
   "pageUrl": "https://www.opcom.ro/grafice-ip-raportPIP-si-volumTranzactionat/ro",
-  "updatedAtUtc": "2026-12-08T06:20:29.546Z",
+  "updatedAtUtc": "2026-12-09T03:59:29.903Z",
   "generatedBy": "GitHub Actions / scripts/fetch-opcom-pzu-cache.mjs"
 }
