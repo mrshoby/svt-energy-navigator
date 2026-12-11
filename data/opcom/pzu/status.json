@@ -1,17 +1,11 @@
 {
-  "ok": false,
+  "ok": true,
   "source": "OPCOM PZU / ROPEX_DAM_15min",
   "sourceMode": "github-actions-ingest",
-  "deliveryDay": "2026-12-10",
-  "sourceUrl": "https://www.opcom.ro/rapoarte-pzu-raportPIP-export-csv/10/12/2026/ro",
-  "generatedAtUtc": "2026-12-10T07:18:51.656Z",
-  "status": "opcom-unavailable-preserve-last-cache",
-  "stale": true,
-  "error": "fetch failed",
-  "lastGoodDeliveryDay": "2026-12-09",
-  "lastGoodUpdatedAtUtc": "2026-12-09T03:59:29.903Z",
-  "lastGoodIntervals": 96,
-  "latestFilePreserved": true,
-  "fallbackStrategy": "SVT Worker should use ENTSO-E A44 live price when OPCOM cache is missing/stale/unavailable.",
-  "note": "OPCOM fetch failed. latest.json was not overwritten and the workflow exits successfully so scheduled GitHub Actions do not stay red."
+  "deliveryDay": "2026-12-11",
+  "sourceUrl": "https://www.opcom.ro/rapoarte-pzu-raportPIP-export-csv/11/12/2026/ro",
+  "generatedAtUtc": "2026-12-11T00:29:18.008Z",
+  "httpStatus": 200,
+  "intervals": 96,
+  "latestFile": "data/opcom/pzu/latest.json"
 }
