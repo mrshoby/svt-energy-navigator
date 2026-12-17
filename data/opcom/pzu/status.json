@@ -4,7 +4,7 @@
   "sourceMode": "github-actions-ingest",
   "deliveryDay": "2026-12-17",
   "sourceUrl": "https://www.opcom.ro/rapoarte-pzu-raportPIP-export-csv/17/12/2026/ro",
-  "generatedAtUtc": "2026-12-17T16:56:27.674Z",
+  "generatedAtUtc": "2026-12-17T20:58:01.141Z",
   "status": "opcom-unavailable-preserve-last-cache",
   "stale": true,
   "error": "fetch failed",
