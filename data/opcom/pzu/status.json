@@ -2,9 +2,9 @@
   "ok": true,
   "source": "OPCOM PZU / ROPEX_DAM_15min",
   "sourceMode": "github-actions-ingest",
-  "deliveryDay": "2026-12-19",
-  "sourceUrl": "https://www.opcom.ro/rapoarte-pzu-raportPIP-export-csv/19/12/2026/ro",
-  "generatedAtUtc": "2026-12-19T22:25:45.785Z",
+  "deliveryDay": "2026-12-20",
+  "sourceUrl": "https://www.opcom.ro/rapoarte-pzu-raportPIP-export-csv/20/12/2026/ro",
+  "generatedAtUtc": "2026-12-20T01:16:31.936Z",
   "httpStatus": 200,
   "intervals": 96,
   "latestFile": "data/opcom/pzu/latest.json"
