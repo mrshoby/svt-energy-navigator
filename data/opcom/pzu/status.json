@@ -4,7 +4,7 @@
   "sourceMode": "github-actions-ingest",
   "deliveryDay": "2026-12-27",
   "sourceUrl": "https://www.opcom.ro/rapoarte-pzu-raportPIP-export-csv/27/12/2026/ro",
-  "generatedAtUtc": "2026-12-27T19:43:50.652Z",
+  "generatedAtUtc": "2026-12-27T23:17:41.508Z",
   "httpStatus": 200,
   "intervals": 96,
   "latestFile": "data/opcom/pzu/latest.json"
